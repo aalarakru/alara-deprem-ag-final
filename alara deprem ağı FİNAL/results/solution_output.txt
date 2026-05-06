@@ -1,0 +1,31 @@
+============================================================
+  Istanbul ISP Fiber Network — Results
+============================================================
+
+-- NETWORK STATISTICS --
+  num_nodes                : 8
+  num_edges                : 13
+  is_connected             : True
+  avg_degree               : 3.25
+  density                  : 0.4643
+
+-- DIJKSTRA FROM 'Sisli' (weight: latency_ms) --
+  Beyoglu     :    5 ms  |  Sisli -> Beyoglu
+  Besiktas    :    8 ms  |  Sisli -> Besiktas
+  Fatih       :   10 ms  |  Sisli -> Fatih
+  Uskudar     :   22 ms  |  Sisli -> Besiktas -> Uskudar
+  Bakirkoy    :   25 ms  |  Sisli -> Fatih -> Bakirkoy
+  Kadikoy     :   26 ms  |  Sisli -> Besiktas -> Kadikoy
+  Maltepe     :   38 ms  |  Sisli -> Besiktas -> Uskudar -> Maltepe
+
+-- MINIMUM SPANNING TREE (weight: cost_usd) --
+  Total cost  : $185,500
+  Total length: 31.7 km
+
+-- MANAGERIAL INTERPRETATION --
+  The Sisli -> Besiktas corridor is the most critical link,
+  carrying traffic to both the European and Asian sides.
+  Priority: bandwidth upgrade + redundant backup cable.
+
+  MST shows 7 links suffice for full connectivity at $185,500.
+  The remaining 6 links provide redundancy for production use.

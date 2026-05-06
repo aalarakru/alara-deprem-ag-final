@@ -1,0 +1,14 @@
+source,target,distance_km,latency_ms,cost_usd,bandwidth_gbps,cable_type
+Sisli,Beyoglu,2.1,5,12500,10,underground_fiber
+Sisli,Besiktas,3.4,8,19800,10,underground_fiber
+Sisli,Fatih,4.1,10,24000,10,underground_fiber
+Beyoglu,Fatih,2.8,7,16500,10,underground_fiber
+Beyoglu,Besiktas,2.5,6,14800,10,underground_fiber
+Besiktas,Kadikoy,8.2,18,68000,10,submarine_fiber
+Fatih,Uskudar,6.2,13,52000,10,submarine_fiber
+Fatih,Bakirkoy,7.5,15,43500,10,underground_fiber
+Kadikoy,Uskudar,3.1,9,18200,10,underground_fiber
+Kadikoy,Maltepe,9.4,20,54800,10,underground_fiber
+Uskudar,Maltepe,7.8,16,45500,10,underground_fiber
+Bakirkoy,Maltepe,11.2,22,65200,10,underground_fiber
+Besiktas,Uskudar,5.9,14,34500,10,submarine_fiber
